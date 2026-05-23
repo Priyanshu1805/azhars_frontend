@@ -1,0 +1,9 @@
+.page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 80px; background: var(--dark-2); }
+.card { background: var(--dark-3); border: 1px solid rgba(201,168,76,0.15); padding: 3rem; width: 100%; max-width: 420px; }
+.title { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; color: var(--ivory); margin-bottom: 0.3rem; }
+.sub { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.1em; margin-bottom: 2rem; }
+.form { display: flex; flex-direction: column; gap: 0.8rem; }
+.label { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); }
+.input { background: var(--dark-4); border: 0.5px solid rgba(201,168,76,0.15); padding: 0.8rem 1rem; font-family: 'Jost', sans-serif; font-size: 0.88rem; color: var(--ivory); outline: none; width: 100%; transition: border-color 0.3s; }
+.input:focus { border-color: rgba(201,168,76,0.4); }
+.switch { text-align: center; font-size: 0.8rem; color: var(--text-muted); margin-top: 1.5rem; }

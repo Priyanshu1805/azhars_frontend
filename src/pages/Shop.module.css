@@ -1,0 +1,23 @@
+.page { padding-top: 80px; }
+.header { background: var(--dark-2); padding: 4rem 0 3rem; border-bottom: 0.5px solid rgba(201,168,76,0.12); }
+.layout { display: grid; grid-template-columns: 260px 1fr; gap: 3rem; padding-top: 3rem; padding-bottom: 5rem; }
+.sidebar { background: var(--dark-3); border: 1px solid rgba(201,168,76,0.08); padding: 1.8rem; height: fit-content; position: sticky; top: 100px; }
+.filterGroup { margin-bottom: 2rem; border-bottom: 0.5px solid rgba(201,168,76,0.08); padding-bottom: 1.5rem; }
+.filterTitle { font-family: 'Cinzel', serif; font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+.filterOpt { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; padding: 4px 0; transition: color 0.2s; }
+.filterOpt input { accent-color: var(--gold); }
+.filterOpt.active, .filterOpt:hover { color: var(--ivory); }
+.priceInputs { display: flex; align-items: center; gap: 8px; }
+.priceInput { flex: 1; background: var(--dark-4); border: 0.5px solid rgba(201,168,76,0.15); padding: 6px 8px; font-size: 0.78rem; color: var(--ivory); font-family: 'Jost', sans-serif; outline: none; width: 80px; }
+.clearBtn { width: 100%; font-family: 'Cinzel', serif; font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; background: none; border: 0.5px solid rgba(201,168,76,0.3); color: var(--text-muted); padding: 0.7rem; cursor: pointer; transition: all 0.3s; margin-top: 0.5rem; }
+.clearBtn:hover { border-color: var(--gold); color: var(--gold); }
+.toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.resultCount { font-size: 0.75rem; color: var(--text-muted); letter-spacing: 0.1em; }
+.sortSelect { background: var(--dark-3); border: 0.5px solid rgba(201,168,76,0.15); color: var(--ivory); font-family: 'Jost', sans-serif; font-size: 0.8rem; padding: 6px 10px; outline: none; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.empty { text-align: center; padding: 5rem; color: var(--text-muted); font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; }
+.pagination { display: flex; gap: 8px; justify-content: center; margin-top: 3rem; }
+.pageBtn { width: 36px; height: 36px; background: var(--dark-3); border: 0.5px solid rgba(201,168,76,0.12); color: var(--text-muted); font-family: 'Jost', sans-serif; cursor: pointer; transition: all 0.3s; }
+.pageBtn:hover, .activePage { background: var(--gold); color: var(--dark); border-color: var(--gold); }
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } .sidebar { position: static; } }
